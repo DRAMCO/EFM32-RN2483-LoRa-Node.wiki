@@ -1,1 +1,42 @@
-TODO
+![Shake Egg topology](https://github.com/guusleenders/EFM32-RN2483-LoRa-Node/blob/master/img/shake_egg.png)
+
+# Overview 
+Here, a user first scans the QR-code on the egg. This QR-code contains a URL which allows the user to claim that he or she has found the egg. Subsequently, the user shakes the egg. Which wakes-up the microprocessor and a LoRa packet is sent to the TTN which registers the claimed egg. A database will contain all the eggs with their corresponding locations and their finders.
+
+
+## The egg
+The egg will feature an XXXXXX (@Guus/Geoff) which offers the functionality to wake the microprocessor when a shaking motion is detected. A LoRa message is made containing an unique hard-coded ID. This ID will be used at the DB to link the finder with the egg. 
+
+The egg will include:
+- QR-code containing a "claim-your-egg"-URL
+- Accelerometer XXXXX (@Guus/Geoff)
+
+## TTN
+All eggs will operate in the same TTN application. This application will include an integration with a DB. When a message is received from the egg, the unique ID will be sent to a DB with the corresponding local time. This timestamp will be used to validate the claim that an egg is found by the user. More precisely, the maximum time between receiving the shake LoRa message and the registration needs to be less than one minute. Otherwise, the linking has not succeeded.
+
+## PHP Script
+The PHP script will integrate the user claim and the egg shake with the database.
+Api:
+
+- dramco.be/demos/shake-my-egg/user-claim?egg-id={egg-id}
+- dramco.be/demos/shake-my-egg/egg-shaken?egg-id={egg-id}
+
+In both cases the script will check the condition as exlpained in Section TTN. 
+
+## Database
+The database will be hosted at dramco.be. The database will include the following table:
+
+| Unique Egg ID 	| latitude  	| longitude 	| timestamp Shake 	| timestamp Claimed 	| User             	| Claimed 	|
+|---------------	|-----------	|-----------	|-----------------	|-------------------	|------------------	|---------	|
+| 144e65465     	| 51.173822 	| 3.958036  	| 1528243230      	| 1528243200        	| Gilles Callebaut 	| True    	|
+| 5354ee351     	| 51.061153 	| 3.708705  	| 1519849029      	|                   	|                  	|         	|
+| 564f6f46      	| 51.091819 	| 3.967715  	|                 	| 1528243200        	| Gilles Callebaut 	|         	|
+
+## Web Interface
+1. User claims egg
+Web UI which will be shown when scanning the QR-code.
+- QR-code link: dramco.be/demos/shake-my-egg/egg-found?egg-id={egg-id}
+Their a user fills in its name, the egg-id will already be filled in.
+After submitting its claim, the user will be redirected to:
+- dramco.be/demos/shake-my-egg/user-claim?egg-id={egg-id}
+
