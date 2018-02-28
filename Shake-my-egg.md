@@ -36,7 +36,14 @@ The database will be hosted at dramco.be. The database will include the followin
 1. User claims egg
 Web UI which will be shown when scanning the QR-code.
 - QR-code link: dramco.be/demos/shake-my-egg/egg-found?egg-id={egg-id}
-Their a user fills in its name, the egg-id will already be filled in.
-After submitting its claim, the user will be redirected to:
+
+There a user fills in his/her name (the egg-id will already be filled in).
+After submitting their claim, the user will be redirected to:
 - dramco.be/demos/shake-my-egg/user-claim?egg-id={egg-id}
+
+The user will be prompted if the claim was successful or not.
+
+2. Homepage
+After which, he or she will be redirected to the homepage containing a map with the location of all the eggs, a dashboard with the highest ranking users (i.e., they found the most eggs) and the number of eggs which still needs to be found.
+
 
