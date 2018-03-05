@@ -14,12 +14,11 @@ The egg will include:
 ## TTN
 All eggs will operate in the same TTN application. This application will include an integration with a DB. When a message is received from the egg, the unique ID will be sent to a DB with the corresponding local time. This timestamp will be used to validate the claim that an egg is found by the user. More precisely, the maximum time between receiving the shake LoRa message and the registration needs to be less than one minute. Otherwise, the linking has not succeeded.
 
-## PHP Script
-The PHP script will integrate the user claim and the egg shake with the database.
-Api:
+### MQTT integration
+The application will have an MQTT integration to notify the users that an egg is shaken. The specific location of the egg will be, however, unknown to the users. They will only know that an egg was shaken. More information regarding MQTT for TTN can be found [here](https://www.thethingsnetwork.org/docs/applications/mqtt/).
 
-- dramco.be/demos/shake-my-egg/user-claim?egg-id={egg-id}
-- dramco.be/demos/shake-my-egg/egg-shaken?egg-id={egg-id}
+## PHP Script
+The PHP script will integrate the user claim and the egg shake with the database: `dramco.be/demos/shake-my-egg/api/user-claim`.
 
 In both cases, the script will check the condition as explained in Section TTN. 
 
