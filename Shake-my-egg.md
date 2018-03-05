@@ -106,7 +106,7 @@ Reguest the number of eggs which are still hidden or found and their location.
 #### Success Responses
 **Code** : `200 OK`
 
-**Content example** : Response will contain the number of eggs that are still hidden and found.
+**Content example** : Response will contain the number of eggs that are still hidden and found (+ their location).
 
 ```json
 {
