@@ -93,7 +93,7 @@ If not:
 ```
 
 ### Eggs status
-Reguest the number of eggs which are still hidden or found.
+Reguest the number of eggs which are still hidden or found and their location.
 
 **URL** : `dramco.be/demos/shake-my-egg/api/hidden-eggs`
 
@@ -110,8 +110,19 @@ Reguest the number of eggs which are still hidden or found.
 
 ```json
 {
-    "hidden": 32,
-    "found" : 2
+    "hidden":1,
+    "found":2,
+    "locations":
+    [
+        {
+            "latitude":"51.1738",
+            "longitude":"3.95804"
+        },
+        {
+            "latitude":"51",
+            "longitude":"3"
+        }
+    ]
 }
 ```
 
