@@ -1,14 +1,14 @@
 ![Shake Egg topology](https://github.com/guusleenders/EFM32-RN2483-LoRa-Node/blob/master/img/shake_egg.png)
 
 # Overview 
-Here, a user first scans the QR-code on the egg. This QR-code contains a URL which allows the user to claim that he or she has found the egg. Subsequently, the user shakes the egg. Which wakes-up the microprocessor and a LoRa packet is sent to the TTN which registers the claimed egg. A database will contain all the eggs with their corresponding locations and their finders.
+Here, a user first scans the QR-code on the egg. This QR-code contains a unique ID which allows the user to claim that he or she has found the egg. Subsequently, the user shakes the egg. Which wakes-up the microprocessor and a LoRa packet is sent to the TTN which registers the egg. Thereafter, the user needs to claim the egg by means of the code from the QR-code. A database will contain all the eggs with their corresponding locations and their finders.
 
 
 ## The egg
 The egg will feature an XXXXXX (@Guus/Geoff) which offers the functionality to wake the microprocessor when a shaking motion is detected. A LoRa message is made containing a unique hard-coded ID. This ID will be used at the DB to link the finder with the egg. 
 
 The egg will include:
-- QR-code containing a "claim-your-egg"-URL
+- QR-code containing its unique ID
 - Accelerometer XXXXX (@Guus/Geoff)
 
 ## TTN
@@ -18,12 +18,12 @@ All eggs will operate in the same TTN application. This application will include
 The application will have an MQTT integration to notify the users that an egg is shaken. The specific location of the egg will be, however, unknown to the users. They will only know that an egg was shaken. More information regarding MQTT for TTN can be found [here](https://www.thethingsnetwork.org/docs/applications/mqtt/).
 
 ## PHP Script
-The PHP script will integrate the user claim and the egg shake with the database: `dramco.be/demos/shake-my-egg/api/user-claim`.
-
-In both cases, the script will check the condition as explained in Section TTN. 
+A PHP script will integrate the users claim and the egg shake with the database: `dramco.be/demos/shake-my-egg/api/user-claim`. The script will check the condition as explained in Section TTN. 
 
 ## Database
-The database will be hosted at dramco.be. The database will include the following table:
+The database will be hosted at `dramco.be`. The database will include the following tables:
+
+- Egg:
 
 | Unique Egg ID 	| latitude  	| longitude 	| timestamp Shake 	|
 |---------------	|-----------	|-----------	|-----------------	|
@@ -31,13 +31,15 @@ The database will be hosted at dramco.be. The database will include the followin
 | 5354ee351     	| 51.061153 	| 3.708705  	| 1519849029      	|
 | 564f6f46      	| 51.091819 	| 3.967715  	|                 	| 
 
+- EggUser:
+
 | Unique Egg ID 	| User             	|
 |---------------	|------------------	|
 | 144e65465     	|  Gilles Callebaut 	| 
 | 5354ee351     	|                   	|  
 | 564f6f46      	|                   	| 
  
-
+<!---
 ## Web Interface
 1. User claims egg
 Web UI which will be shown when scanning the QR-code.
@@ -51,7 +53,7 @@ The user will be prompted if the claim was successful or not.
 
 2. Homepage
 After which, he or she will be redirected to the homepage containing a map with the location of all the eggs, a dashboard with the highest ranking users (i.e., they found the most eggs) and the number of eggs which still needs to be found.
-
+-->
 
 
 ## API
