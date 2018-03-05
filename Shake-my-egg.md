@@ -57,9 +57,36 @@ After which, he or she will be redirected to the homepage containing a map with 
 
 ## API
 ### Claim your egg
-dramco.be/demos/shake-my-egg/user-claim?egg-id={egg-id}
+Register a claim for an egg by a user.
 
-### 
-dramco.be/demos/shake-my-egg/egg-found?egg-id={egg-id}
-dramco.be/demos/shake-my-egg/user-claim?egg-id={egg-id}
+**URL** : `dramco.be/demos/shake-my-egg/api/user-claim?egg-id={egg-id}`
 
+**Method** : `PUT`
+
+**Auth required** : No
+
+**Permissions required** : None
+
+**Data examples**
+
+Partial data is allowed.
+
+```json
+{
+    "name": "player007",
+    "egg_id" : 144e65465 
+}
+```
+## Success Responses
+
+**Condition** : Data provided is valid.
+
+**Code** : `200 OK`
+
+**Content example** : Response will reflect back the claim:
+
+```json
+{
+    "success": true
+}
+```
