@@ -78,7 +78,7 @@ Partial data is not allowed.
     "egg_id" : 144e65465 
 }
 ```
-## Success Responses
+#### Success Responses
 
 **Condition** : Data provided is valid.
 
@@ -112,7 +112,7 @@ Reguest the number of eggs which are still hidden or found.
 
 **Permissions required** : None
 
-## Success Responses
+#### Success Responses
 **Code** : `200 OK`
 
 **Content example** : Response will contain the number of eggs that are still hidden and found.
