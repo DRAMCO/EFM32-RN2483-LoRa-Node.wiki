@@ -59,7 +59,7 @@ After which, he or she will be redirected to the homepage containing a map with 
 ### Claim your egg
 Register a claim for an egg by a user.
 
-**URL** : `dramco.be/demos/shake-my-egg/api/user-claim?egg-id={egg-id}`
+**URL** : `dramco.be/demos/shake-my-egg/api/user-claim
 
 **Method** : `PUT`
 
@@ -69,7 +69,7 @@ Register a claim for an egg by a user.
 
 **Data examples**
 
-Partial data is allowed.
+Partial data is not allowed.
 
 ```json
 {
@@ -83,10 +83,45 @@ Partial data is allowed.
 
 **Code** : `200 OK`
 
-**Content example** : Response will reflect back the claim:
+**Content example** : Response will reflect back the claim.
 
+If the claim was successful:
 ```json
 {
-    "success": true
+    "success": true,
+    "latitude" : 51.173822,
+    "longitude" : 3.958036
 }
 ```
+If not:
+```json
+{
+    "success": false
+}
+```
+
+### How many eggs are still 
+Register a claim for an egg by a user.
+
+**URL** : `dramco.be/demos/shake-my-egg/api/hidden-eggs`
+
+**Method** : `GET`
+
+**Auth required** : No
+
+**Permissions required** : None
+
+## Success Responses
+**Code** : `200 OK`
+
+**Content example** : Response will contain the number of eggs that are still hidden and found.
+
+If the claim was successful:
+```json
+{
+    "hidden": 32,
+    "found" : 2
+}
+```
+
+
