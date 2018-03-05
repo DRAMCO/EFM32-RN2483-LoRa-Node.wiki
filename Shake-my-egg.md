@@ -59,7 +59,7 @@ After which, he or she will be redirected to the homepage containing a map with 
 ### Claim your egg
 Register a claim for an egg by a user.
 
-**URL** : `dramco.be/demos/shake-my-egg/api/user-claim
+**URL** : `dramco.be/demos/shake-my-egg/api/user-claim`
 
 **Method** : `PUT`
 
