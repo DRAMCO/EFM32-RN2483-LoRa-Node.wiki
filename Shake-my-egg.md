@@ -5,7 +5,7 @@ Here, a user first scans the QR-code on the egg. This QR-code contains a URL whi
 
 
 ## The egg
-The egg will feature an XXXXXX (@Guus/Geoff) which offers the functionality to wake the microprocessor when a shaking motion is detected. A LoRa message is made containing an unique hard-coded ID. This ID will be used at the DB to link the finder with the egg. 
+The egg will feature an XXXXXX (@Guus/Geoff) which offers the functionality to wake the microprocessor when a shaking motion is detected. A LoRa message is made containing a unique hard-coded ID. This ID will be used at the DB to link the finder with the egg. 
 
 The egg will include:
 - QR-code containing a "claim-your-egg"-URL
@@ -21,16 +21,23 @@ Api:
 - dramco.be/demos/shake-my-egg/user-claim?egg-id={egg-id}
 - dramco.be/demos/shake-my-egg/egg-shaken?egg-id={egg-id}
 
-In both cases the script will check the condition as exlpained in Section TTN. 
+In both cases, the script will check the condition as explained in Section TTN. 
 
 ## Database
 The database will be hosted at dramco.be. The database will include the following table:
 
-| Unique Egg ID 	| latitude  	| longitude 	| timestamp Shake 	| timestamp Claimed 	| User             	| Claimed 	|
-|---------------	|-----------	|-----------	|-----------------	|-------------------	|------------------	|---------	|
-| 144e65465     	| 51.173822 	| 3.958036  	| 1528243230      	| 1528243200        	| Gilles Callebaut 	| True    	|
-| 5354ee351     	| 51.061153 	| 3.708705  	| 1519849029      	|                   	|                  	|         	|
-| 564f6f46      	| 51.091819 	| 3.967715  	|                 	| 1528243200        	| Gilles Callebaut 	|         	|
+| Unique Egg ID 	| latitude  	| longitude 	| timestamp Shake 	|
+|---------------	|-----------	|-----------	|-----------------	|
+| 144e65465     	| 51.173822 	| 3.958036  	| 1528243230      	| 
+| 5354ee351     	| 51.061153 	| 3.708705  	| 1519849029      	|
+| 564f6f46      	| 51.091819 	| 3.967715  	|                 	| 
+
+| Unique Egg ID 	| User             	|
+|---------------	|------------------	|
+| 144e65465     	|  Gilles Callebaut 	| 
+| 5354ee351     	|                   	|  
+| 564f6f46      	|                   	| 
+The egg must be shaken **before** a user claims his or her egg. 
 
 ## Web Interface
 1. User claims egg
