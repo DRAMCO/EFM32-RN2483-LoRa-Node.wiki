@@ -21,24 +21,15 @@ The application will have an MQTT integration to notify the users that an egg is
 A PHP script will integrate the users claim and the egg shake with the database: `dramco.be/demos/shake-my-egg/api/user-claim`. The script will check the condition as explained in Section TTN. 
 
 ## Database
-The database will be hosted at `dramco.be`. The database will include the following tables:
+The database will be hosted at `dramco.be`. The database will include the following table:
 
-- Egg:
 
-| Unique Egg ID 	| latitude  	| longitude 	| timestamp Shake 	|
-|---------------	|-----------	|-----------	|-----------------	|
-| 144e65465     	| 51.173822 	| 3.958036  	| 1528243230      	| 
-| 5354ee351     	| 51.061153 	| 3.708705  	| 1519849029      	|
-| 564f6f46      	| 51.091819 	| 3.967715  	|                 	| 
+| Unique Egg ID 	| latitude  	| longitude 	| timestamp Shake 	| User |
+|---------------	|-----------	|-----------	|-----------------	|------------------	|
+| 144e65465     	| 51.173822 	| 3.958036  	| 1528243230      	| Gilles C |
+| 5354ee351     	| 51.061153 	| 3.708705  	| 1519849029      	||
+| 564f6f46      	| 51.091819 	| 3.967715  	|                 	| |
 
-- EggUser:
-
-| Unique Egg ID 	| User             	|
-|---------------	|------------------	|
-| 144e65465     	|  Gilles Callebaut 	| 
-| 5354ee351     	|                   	|  
-| 564f6f46      	|                   	| 
- 
 <!---
 ## Web Interface
 1. User claims egg
