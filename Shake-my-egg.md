@@ -37,7 +37,7 @@ The database will be hosted at dramco.be. The database will include the followin
 | 144e65465     	|  Gilles Callebaut 	| 
 | 5354ee351     	|                   	|  
 | 564f6f46      	|                   	| 
-The egg must be shaken **before** a user claims his or her egg. 
+ 
 
 ## Web Interface
 1. User claims egg
@@ -53,4 +53,13 @@ The user will be prompted if the claim was successful or not.
 2. Homepage
 After which, he or she will be redirected to the homepage containing a map with the location of all the eggs, a dashboard with the highest ranking users (i.e., they found the most eggs) and the number of eggs which still needs to be found.
 
+
+
+## API
+### Claim your egg
+dramco.be/demos/shake-my-egg/user-claim?egg-id={egg-id}
+
+### 
+dramco.be/demos/shake-my-egg/egg-found?egg-id={egg-id}
+dramco.be/demos/shake-my-egg/user-claim?egg-id={egg-id}
 
