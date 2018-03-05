@@ -101,8 +101,8 @@ If not:
 }
 ```
 
-### How many eggs are still 
-Register a claim for an egg by a user.
+### Eggs status
+Reguest the number of eggs which are still hidden or found.
 
 **URL** : `dramco.be/demos/shake-my-egg/api/hidden-eggs`
 
@@ -117,7 +117,6 @@ Register a claim for an egg by a user.
 
 **Content example** : Response will contain the number of eggs that are still hidden and found.
 
-If the claim was successful:
 ```json
 {
     "hidden": 32,
