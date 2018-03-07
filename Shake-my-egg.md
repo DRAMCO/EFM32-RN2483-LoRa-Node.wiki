@@ -17,6 +17,8 @@ All eggs will operate in the same TTN application. This application will include
 ### MQTT integration
 The application will have an MQTT integration to notify the users that an egg is shaken. The specific location of the egg will be, however, unknown to the users. They will only know that an egg was shaken. More information regarding MQTT for TTN can be found [here](https://www.thethingsnetwork.org/docs/applications/mqtt/).
 
+Application key needed for MQTT: `ttn-account-v2.YYnDLDchvZxg5z7RCTRaO9o2ksDCbGxPrZncfmbAQKc`
+
 ## PHP Script
 A PHP script will integrate the users claim and the egg shake with the database: `dramco.be/demos/shake-my-egg/api/user-claim`. The script will check the condition as explained in Section TTN. 
 
