@@ -53,7 +53,7 @@ After which, he or she will be redirected to the homepage containing a map with 
 ### Claim your egg
 Register a claim for an egg by a user.
 
-**URL** : `dramco.be/demos/shake-my-egg/api/user-claim`
+**URL** : `dramco.be/demos/shake-my-egg/api/user-claim.php`
 
 **Method** : `PUT`
 
@@ -95,9 +95,9 @@ If not:
 ```
 
 ### Eggs status
-Reguest the number of eggs which are still hidden or found and their location.
+Request the number of eggs which are still hidden or found and their location.
 
-**URL** : `dramco.be/demos/shake-my-egg/api/hidden-eggs`
+**URL** : `dramco.be/demos/shake-my-egg/api/hidden-eggs.php`
 
 **Method** : `GET`
 
