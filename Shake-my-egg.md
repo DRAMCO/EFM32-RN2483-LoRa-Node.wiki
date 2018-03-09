@@ -55,7 +55,7 @@ Register a claim for an egg by a user.
 
 **URL** : `dramco.be/demos/shake-my-egg/api/user-claim.php`
 
-**Method** : `PUT`
+**Method** : `POST`
 
 **Auth required** : No
 
