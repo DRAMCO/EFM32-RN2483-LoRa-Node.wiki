@@ -127,5 +127,42 @@ Request the number of eggs which are still hidden or found and their location.
     ]
 }
 ```
+### DEBUG - Get location of an Egg
 
+**URL** : `dramco.be/demos/shake-my-egg/api/location.php?id={id}`
+
+**Method** : `GET`
+
+**Auth required** : No
+
+**Permissions required** : None
+
+#### Success Responses
+**Code** : `200 OK`
+
+**Content example** : Response will contain the location of the requested egg (id).
+
+```json
+{
+   "id":"1",
+   "latitude":"51.1738",
+   "longitude":"3.95804"
+}
+```
+
+
+### DEBUG - Unclaim your egg
+Unregister a claim for an egg by a user.
+
+**URL** : `dramco.be/demos/shake-my-egg/api/remove-user.php?id={id}`
+
+**Method** : `GET` (ino not the best method)
+
+**Auth required** : No
+
+**Permissions required** : None
+
+#### Success Responses
+
+**Code** : `200 OK`
 
